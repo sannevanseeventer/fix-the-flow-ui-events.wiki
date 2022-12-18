@@ -35,15 +35,36 @@ box-shadow: inset 100px 0 0 0 var(--highlight-primary);
 ```
 
 <h4> Button 4 </h4>
-
+Button 4 vult zich met kleur bij een longpress. Koop daagde mij uit om dit uit te zoeken en te proberen. Dit heb ik toegepast met een mouseup en mousedown. Een codevoorbeeld kan je zien bij het onderdeel 'bouwen'. 
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208295636-5c51e860-7165-4eca-82db-7a56f30b8449.JPG" width="300" height="400"/>
 
 <br>
 
 <h4> Button 5 </h4>
-
+Button 5 verdwijnt boven uit beeld en komt vervolgens vanaf de rechterkant weer terug op de plek. Dit heb ik toegepast met translateY en translateX.  
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208295714-d9464f9e-8a3e-4cea-994b-f17a6be5be40.JPG" width="300" height="400"/>
 
+```css
+@keyframes {
+  0% {
+    transform: scale(1, 1) translateY(0rem);
+  }
+  50% {
+    transform: scale(1, 1) translateY(-50rem);
+  }
+
+  60% {
+    transform: scale(1, 1) translateX(50rem);
+  }
+
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+```
 <br>
 
 <h4> Button 6 </h4>
