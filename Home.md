@@ -10,9 +10,14 @@ Ik ben begonnen met het schetsen van de buttons en de animaties. Ik had veel ide
 <br>
 
 <h4> Button 2: </h4>
+
+<img src= "https://user-images.githubusercontent.com/112857444/208294414-6219b004-d26e-481a-b0ce-ae905b984611.JPG" width="300" height="400"/>
+
 <br>
 
-![IMG_4310](https://user-images.githubusercontent.com/112857444/208294414-6219b004-d26e-481a-b0ce-ae905b984611.JPG)
+<h4> Button 3: </h4>
+
+<img src= "https://user-images.githubusercontent.com/112857444/208294984-870c1b7d-552f-4686-a8ec-e1761b3b1cd9.JPG" width="300" height="400"/>
 
 <br>
 
