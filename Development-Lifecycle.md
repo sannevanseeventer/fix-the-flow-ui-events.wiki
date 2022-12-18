@@ -8,6 +8,7 @@ Ik ben begonnen met het schetsen van de buttons en de animaties. Ik had veel ide
 <br>
 
 <h4> Button 1 </h4>
+Button 1 verdwijnt bij het klikken op de button. Dit heb ik toegepast door de scale te veranderen van (1,1) naar (0,0) en weer terug naar (1,1) op 100%. Daarnaast veranderd de kleur ook bij terugkomst van de button. 
 
 <img src= "https://user-images.githubusercontent.com/112857444/208294390-5ad05dd7-0846-473d-a3c9-05324173a678.JPG" width="300" height="400"/>
 
