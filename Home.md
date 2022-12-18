@@ -6,7 +6,7 @@ Ik ben begonnen met het schetsen van de buttons en de animaties. Ik had veel ide
 <h4> Button 1: </h4>
 <br>
 
-![IMG_4301](https://user-images.githubusercontent.com/112857444/208294390-5ad05dd7-0846-473d-a3c9-05324173a678.JPG {width=50% height=50%})
+![IMG_4301](https://user-images.githubusercontent.com/112857444/208294390-5ad05dd7-0846-473d-a3c9-05324173a678.JPG = 250x250)
 
 <br>
 
