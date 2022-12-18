@@ -28,14 +28,11 @@ Button 3 wordt gevuld met kleur van links naar rechts. Dit heb ik toegepast door
 <br>
 <br>
 <img src= "https://user-images.githubusercontent.com/112857444/208294984-870c1b7d-552f-4686-a8ec-e1761b3b1cd9.JPG" width="300" height="400"/>
-<br>
 
 ```css
 animation-timing-function: linear(0.28, 0.84, 0.42, 1);
 box-shadow: inset 100px 0 0 0 var(--highlight-primary);
 ```
-<br>
-
 
 <h4> Button 4 </h4>
 
