@@ -68,32 +68,52 @@ Button 5 verdwijnt boven uit beeld en komt vervolgens vanaf de rechterkant weer 
 <br>
 
 <h4> Button 6 </h4>
-
+Button 6 draait 2 keer rond bij klikken op de button. Dit heb ik toegepast met rotate(360deg).
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208295733-44676143-f07e-49b4-b737-ffe394264196.JPG" width="300" height="400"/>
 
 <br>
 
 
 <h4> Button 7 </h4>
-
+Button 7 heeft een springend blob effect. Dit heb ik toegepast door te spelen met translate3D en scale3D.  
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208295798-f385f425-0df7-42be-a166-ea238831e9e1.JPG" width="300" height="400"/>
 
 <br>
 
 <h4> Button 8 </h4>
-
+Button 8 beweegt heen en weer bij dubbelklikken. Dit heb ik toegepast door de dblclick event. Een codevoorbeeld kan je vinden bij het onderdeel 'bouwen'. 
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208295809-39fb579d-aec4-4c40-8dfd-51f679c9c0d0.JPG" width="300" height="400"/>
 
 <br>
 
 <h4> Button 9 </h4>
-
+Button 9 roteert 360graden bij klikken.
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208295946-010ce0de-be95-4860-b748-70b291119f47.JPG" width="300" height="400"/>
 
+```css
+@keyframes rotate {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0) rotate(360deg) ;
+  }
+}
+```
 <br>
 
 <h4> Button 10 </h4>
-
+Button 10 blijft aan het beginpunt hangen bij klikken. Dit heb ik toegepast door translateX en translateY te gebruiken en een rotate toe te passen van 90deg. 
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208295973-3c8045b9-474a-47df-8f18-49eb99ccba43.JPG" width="300" height="400"/>
 
 <br>
