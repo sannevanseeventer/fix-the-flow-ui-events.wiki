@@ -71,31 +71,32 @@ Ik ben begonnen met het schetsen van de buttons en de animaties. Ik had veel ide
 
 
 <h3>Bouwen</h3>
-Bij het bouwen ben ik mobile first begonnen en helemaal vanaf 0. Ik vond het erg lastig om de website responsive te krijgen, maar uiteindelijk is het gelukt. Ik heb in Javascript de code voor de progressbar verwijderd en heb mij volledig gefocust op het responsive krijgen van de website.  
-<br>
+Bij het bouwen heb ik mij voornamelijk gefocust op makkelijke click events om het onder de knie te kunnen krijgen. Enkele buttons hebben ook een longpress en dubbelklik. 
 <br>
 
-```css
+<h4> Longpress </h4>
+
+```js
  
-@media only screen and (min-width: 1024px) {
-    .nav-link {
-        width: 7em;
-    }
+function longPress(el, callback, ms = 1000) {
+  let timeoutId;
 
-    .container {
-        max-width: 1350px;
-    
-    }
+  el.addEventListener("mousedown", () => {
+    timeoutId = setTimeout(() => {
+      callback();
+    }, ms);
+  });
 
-    .shoppingcart{
-        padding: 1em;
-    }
-
-    section{
-        height: 655px;
-    }
+  el.addEventListener("mouseup", () => {
+    clearTimeout(timeoutId);
+  });
+}
 ``` 
+<h4> Dubbelklik <h4>
 
+```js
+feedforward.addEventListener('dblclick', weirdHandler)
+```
 
 <h3>Integreren</h3>
 De site staat online op Github en kan worden bekeken. 
