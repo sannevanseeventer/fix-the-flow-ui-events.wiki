@@ -1,0 +1,54 @@
+<h3>Ontwerpen</h3>
+Ik ben begonnen met het schetsen van de buttons en de animaties. Ik had veel ideeën maar bij sommige buttons wist ik eerst nog niet hoe ik dit voor elkaar kon krijgen met code. Ik heb daarom bij sommige wel en bij sommige buttons geen breakdown met code hoe ik dat zou kunnen doen. Door onderzoek te doen ben ik er bij de die buttons achter gekomen hoe ik het voor elkaar kon krijgen en heb ik dit bij het onderdeel bouwen geïmplementeerd.  
+<br>
+<br>
+
+<h2> Button 1 </h2>
+<br>
+
+![IMG_4301](https://user-images.githubusercontent.com/112857444/208294390-5ad05dd7-0846-473d-a3c9-05324173a678.JPG)
+
+<br>
+
+<h2> Button 2 </h2>
+<br>
+
+![IMG_4310](https://user-images.githubusercontent.com/112857444/208294414-6219b004-d26e-481a-b0ce-ae905b984611.JPG)
+
+<br>
+
+
+
+
+<h3>Bouwen</h3>
+Bij het bouwen ben ik mobile first begonnen en helemaal vanaf 0. Ik vond het erg lastig om de website responsive te krijgen, maar uiteindelijk is het gelukt. Ik heb in Javascript de code voor de progressbar verwijderd en heb mij volledig gefocust op het responsive krijgen van de website.  
+<br>
+<br>
+
+```css
+ 
+@media only screen and (min-width: 1024px) {
+    .nav-link {
+        width: 7em;
+    }
+
+    .container {
+        max-width: 1350px;
+    
+    }
+
+    .shoppingcart{
+        padding: 1em;
+    }
+
+    section{
+        height: 655px;
+    }
+``` 
+
+
+<h3>Integreren</h3>
+De site staat online op Github en kan worden bekeken. 
+
+<h3>Testen</h3>
+Ik heb de site laten testen en bekijken door een studiegenoot en de site is responsive. 
