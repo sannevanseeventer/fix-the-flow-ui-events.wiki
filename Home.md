@@ -3,14 +3,14 @@ Ik ben begonnen met het schetsen van de buttons en de animaties. Ik had veel ide
 <br>
 <br>
 
-<h4> Button 1 </h4>
+<h4> Button 1: </h4>
 <br>
 
 ![IMG_4301](https://user-images.githubusercontent.com/112857444/208294390-5ad05dd7-0846-473d-a3c9-05324173a678.JPG)
 
 <br>
 
-<h4> Button 2 </h4>
+<h4> Button 2: </h4>
 <br>
 
 ![IMG_4310](https://user-images.githubusercontent.com/112857444/208294414-6219b004-d26e-481a-b0ce-ae905b984611.JPG)
