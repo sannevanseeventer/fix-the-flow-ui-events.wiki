@@ -8,7 +8,7 @@ Ik ben begonnen met het schetsen van de buttons en de animaties. Ik had veel ide
 <br>
 
 <h4> Button 1 </h4>
-Button 1 verdwijnt bij het klikken op de button. Dit heb ik toegepast door de scale te veranderen van (1,1) naar (0,0) en weer terug naar (1,1) op 100%. Daarnaast veranderd de kleur ook bij terugkomst van de button. 
+Button 1 verdwijnt bij het klikken op de button. Dit heb ik toegepast door de scale te veranderen van (1,1) naar (0,0) en weer terug naar (1,1) op 100%. Daarnaast verandert de kleur ook bij terugkomst van de button. 
 <br>
 <br>
 <img src= "https://user-images.githubusercontent.com/112857444/208294390-5ad05dd7-0846-473d-a3c9-05324173a678.JPG" width="300" height="400"/>
@@ -16,15 +16,23 @@ Button 1 verdwijnt bij het klikken op de button. Dit heb ik toegepast door de sc
 <br>
 
 <h4> Button 2 </h4>
-
+Button 2 wordt breder bij het klikken. Dit heb ik toegepast door de padding te veranderen. 
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208294414-6219b004-d26e-481a-b0ce-ae905b984611.JPG" width="300" height="400"/>
 
 <br>
 
 <h4> Button 3 </h4>
-
+Button 3 wordt gevuld met kleur van links naar rechts. Dit heb ik toegepast door een inset box-shadow te gebruiken. 
+<br>
+<br>
 <img src= "https://user-images.githubusercontent.com/112857444/208294984-870c1b7d-552f-4686-a8ec-e1761b3b1cd9.JPG" width="300" height="400"/>
 
+```css
+animation-timing-function: linear(0.28, 0.84, 0.42, 1);
+box-shadow: inset 100px 0 0 0 var(--highlight-primary);
+```
 <br>
 
 
