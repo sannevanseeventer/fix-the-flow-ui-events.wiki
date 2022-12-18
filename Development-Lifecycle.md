@@ -92,14 +92,14 @@ function longPress(el, callback, ms = 1000) {
   });
 }
 ``` 
-<h4> Dubbelklik <h4>
+<h4> Dubbelklik </h4>
 
 ```js
 feedforward.addEventListener('dblclick', weirdHandler)
 ```
 
 <h3>Integreren</h3>
-De site staat online op Github en kan worden bekeken. 
+De site staat online op Github en kan worden bekeken, ik heb dit pas gedaan nadat ik alle buttons een animatie had gegeven. Ik moet volgende keer vaker een commit doen, zodat ik code niet kan kwijtraken en terug kan kijken naar oude code. 
 
 <h3>Testen</h3>
-Ik heb de site laten testen en bekijken door een studiegenoot en de site is responsive. 
+Ik heb de site laten bekijken door een studiegenoot en we hebben samen naar de animaties van de buttons gekeken. 
